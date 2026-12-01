@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="578" viewBox="0 0 1100 578" role="img" aria-labelledby="title description">
+  <title id="title">Dark Lore BBS</title>
+  <desc id="description">An ASCII harbour at dusk, with a ship below a half moon, a candlelit island tavern and a pier across the water. Sysop Captain H. Barter.</desc>
+  <style>
+    .ascii { font: 16px 'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace; }
+    .stars { animation: stars 7.4s ease-in-out infinite alternate; }
+    .ship { animation: swell 6.6s ease-in-out infinite; }
+    .wake { animation: wake 5.3s ease-in-out infinite alternate; }
+    .warm { animation: warmth 4.7s ease-in-out infinite alternate; }
+    .warm-late { animation-delay: -2.4s; }
+    @keyframes stars { from { opacity: .48; } to { opacity: .94; } }
+    @keyframes swell {
+      0%, 100% { transform: translate(0, 1px); }
+      50% { transform: translate(5px, -3px); }
+    }
+    @keyframes wake {
+      from { transform: translateX(-7px); opacity: .48; }
+      to { transform: translateX(7px); opacity: .96; }
+    }
+    @keyframes warmth { from { opacity: .47; } to { opacity: .95; } }
+    @media (prefers-reduced-motion: reduce) {
+      .stars, .ship, .wake, .warm { animation: none; }
+    }
+  </style>
+  <defs>
+    <clipPath id="scene"><rect x="1" y="1" width="1098" height="576" rx="11"/></clipPath>
+    <linearGradient id="sky" x2="0%" y2="100%">
+      <stop stop-color="#111025"/>
+      <stop offset=".5" stop-color="#302045"/>
+      <stop offset=".77" stop-color="#693948"/>
+      <stop offset="1" stop-color="#e28755"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0%" y2="100%">
+      <stop stop-color="#393047"/>
+      <stop offset=".25" stop-color="#24203b"/>
+      <stop offset="1" stop-color="#100e21"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x2="0%" y2="100%">
+      <stop stop-color="#fff1c5"/>
+      <stop offset="1" stop-color="#ffd090"/>
+    </linearGradient>
+    <radialGradient id="moon-halo">
+      <stop stop-color="#aa79ac" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#aa79ac" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lamp">
+      <stop stop-color="#ffc373" stop-opacity=".52"/>
+      <stop offset=".53" stop-color="#f49d62" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#f49d62" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="gold-haze" x="-25%" y="-35%" width="150%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5"/>
+    </filter>
+    <pattern id="scanlines" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 4.5h4" stroke="#0d0b1c" stroke-opacity=".18"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#scene)">
+    <rect width="1100" height="328" fill="url(#sky)"/>
+    <ellipse cx="626" cy="132" rx="180" ry="155" fill="url(#moon-halo)"/>
+    <circle cx="626" cy="130" r="77" fill="#2a1f3e" stroke="#88658c" stroke-opacity=".34"/>
+    <path d="M626 53a77 77 0 0 0 0 154Z" fill="#b78672" fill-opacity=".29"/>
+    <g id="starlight" class="ascii stars">
+  <text x="797 852 863 940" y="72" fill="#9987b2">....</text>
+  <text x="775" y="72" fill="#cba6bc">:</text>
+  <text x="775" y="88" fill="#9987b2">.</text>
+  <text x="764" y="88" fill="#eedabf">+</text>
+  <text x="786 973" y="104" fill="#9987b2">..</text>
+  <text x="885" y="104" fill="#bba8c8">*</text>
+  <text x="1061" y="120" fill="#cba6bc">+</text>
+  <text x="764" y="136" fill="#9987b2">.</text>
+  <text x="1039" y="136" fill="#cba6bc">+</text>
+  <text x="764" y="152" fill="#9987b2">.</text>
+  <text x="1028" y="152" fill="#c6abc9">+</text>
+  <text x="533 808 929" y="168" fill="#9987b2">...</text>
+  <text x="1006" y="168" fill="#cba6bc">+</text>
+  <text x="830" y="184" fill="#cba6bc">+</text>
+  <text x="489" y="184" fill="#dbb8bc">*</text>
+  <text x="984" y="200" fill="#9987b2">.</text>
+  <text x="643 808" y="200" fill="#cba6bc">+:</text>
+  <text x="137" y="200" fill="#f3b88d">+</text>
+  <text x="93 104 335 489 511 775" y="216" fill="#9987b2">......</text>
+  <text x="566 577 786 797" y="216" fill="#cba6bc">:*::</text>
+  <text x="236 390 918 951" y="232" fill="#9987b2">....</text>
+  <text x="126 269" y="232" fill="#cba6bc">++</text>
+  <text x="401 467" y="248" fill="#9987b2">..</text>
+  <text x="181 203 566" y="248" fill="#cba6bc">:::</text>
+  <text x="60 115 775 863 962" y="264" fill="#9987b2">.....</text>
+  <text x="478 577" y="264" fill="#cba6bc">:+</text>
+  <text x="379 489 698" y="280" fill="#9987b2">...</text>
+  <text x="60 214 401 456 511 533 786 907 1039" y="296" fill="#9987b2">.........</text>
+  <text x="632 885" y="296" fill="#cba6bc">++</text>
+</g>
+    <g id="waxing-moon" class="ascii ">
+  <text x="632" y="56" fill="#8a689a">.</text>
+  <text x="621" y="56" fill="#ffdc97">%</text>
+  <text x="654 665" y="72" fill="#59456e">.-</text>
+  <text x="632 643" y="72" fill="#8a689a">-:</text>
+  <text x="599" y="72" fill="#f1bf85">#</text>
+  <text x="621" y="72" fill="#ffdc97">%</text>
+  <text x="588 610" y="72" fill="#ffe5aa">@#</text>
+  <text x="654 665 676 687" y="88" fill="#59456e">.-.:</text>
+  <text x="632 643" y="88" fill="#8a689a">:.</text>
+  <text x="577 588" y="88" fill="#c29a76">..</text>
+  <text x="599 610" y="88" fill="#ffdc97">@@</text>
+  <text x="566 621" y="88" fill="#ffe5aa">%#</text>
+  <text x="654 665 676 687" y="104" fill="#59456e">.-..</text>
+  <text x="632 643" y="104" fill="#8a689a">.:</text>
+  <text x="577 588" y="104" fill="#c29a76">%:</text>
+  <text x="555 621" y="104" fill="#ffdc97">@#</text>
+  <text x="566 599 610" y="104" fill="#ffe5aa">@%%</text>
+  <text x="654 665 676 687 698" y="120" fill="#59456e">.:.--</text>
+  <text x="632 643" y="120" fill="#8a689a">..</text>
+  <text x="588 599 610" y="120" fill="#c29a76">%%:</text>
+  <text x="621" y="120" fill="#f1bf85">%</text>
+  <text x="555 566 577" y="120" fill="#ffdc97">#@%</text>
+  <text x="654 665 676 687 698" y="136" fill="#59456e">..-.:</text>
+  <text x="632 643" y="136" fill="#8a689a">-:</text>
+  <text x="588 599 610 621" y="136" fill="#c29a76">.:%%</text>
+  <text x="555" y="136" fill="#f1bf85">%</text>
+  <text x="566" y="136" fill="#ffdc97">%</text>
+  <text x="577" y="136" fill="#ffe5aa">%</text>
+  <text x="654 665 676 687 698" y="152" fill="#59456e">....:</text>
+  <text x="632 643" y="152" fill="#8a689a">::</text>
+  <text x="566 577 588 599 610" y="152" fill="#c29a76">%%:%.</text>
+  <text x="555 621" y="152" fill="#ffe5aa">%%</text>
+  <text x="654 665 676 687" y="168" fill="#59456e">....</text>
+  <text x="632 643" y="168" fill="#8a689a">-:</text>
+  <text x="566 599 610 621" y="168" fill="#ffdc97">%%%%</text>
+  <text x="577 588" y="168" fill="#ffe5aa">%#</text>
+  <text x="654 665 676" y="184" fill="#59456e">...</text>
+  <text x="632 643" y="184" fill="#8a689a">--</text>
+  <text x="577 621" y="184" fill="#f1bf85">%@</text>
+  <text x="588 599 610" y="184" fill="#ffdc97">%%@</text>
+  <text x="654" y="200" fill="#59456e">:</text>
+  <text x="632 643" y="200" fill="#8a689a">--</text>
+  <text x="621" y="200" fill="#f1bf85">@</text>
+  <text x="599 610" y="200" fill="#ffdc97">%#</text>
+</g>
+    <path d="M0 315Q210 296 405 311T784 309T1100 310" stroke="#f49a6d" stroke-opacity=".25" fill="none"/>
+    <rect y="328" width="1100" height="250" fill="url(#sea)"/>
+    <path d="M0 328H1100" stroke="#ffc083" stroke-opacity=".61"/>
+    <path d="M0 339H1100" stroke="#d47f6e" stroke-opacity=".19"/>
+    <g id="harbour" class="ascii ">
+  <text x="93 126 137 148 203 214 225 236" y="328" fill="#a36a73">_/\__/\_</text>
+  <text x="38 49 60 71 82 104 115 159 170 181 192 247 258 269 280" y="344" fill="#63506a">____/\/\__/\___</text>
+  <text x="720 797 841 951 962" y="344" fill="#65465d">~==-:</text>
+  <text x="566 610 632 643 654 698 709" y="344" fill="#8f586a">:=-..-.</text>
+  <text x="27 38 49 60 71 82 93 104 115 126 137 148 159 170 181 192 203 214 225 236 247 258 269 280" y="360" fill="#644158">.._._._._._._._._._._._.</text>
+  <text x="731 775 786 797 841 885 951 1006 1039 1061" y="360" fill="#65465d">.-~-~=.--.</text>
+  <text x="566 577 588 599 676 698" y="360" fill="#8f586a">~--=:.</text>
+  <text x="49 104 126 181 753 786 797 830 852 907 918 1028 1039 1050" y="376" fill="#65465d">..~~:.-===.==.</text>
+  <text x="577 610 632 643 687 709" y="376" fill="#8f586a">==:~-.</text>
+  <text x="38 170 181 995 1017 1039" y="392" fill="#3d3354">.=-.:.</text>
+  <text x="49 126 159 236 280 335 412 489 522 544 577" y="408" fill="#3d3354">-~=~-=.=-=.</text>
+  <text x="27 225 236 247 258 269 335 357 368 423 511 533 588 984 1017" y="424" fill="#3d3354">=.---:.-~...=--</text>
+  <text x="38 60 126 137 159 170 214 302 346 390 412 445 467 478 995" y="440" fill="#3d3354">-..=~--=.~=~:-:</text>
+  <text x="49 148 236 269 280 335 401 445 478 566 1028 1039 1061" y="456" fill="#3d3354">~.~-~==~=:..:</text>
+  <text x="104 148 225 313 324 401 445 467 489 500 544 555 577 1061" y="472" fill="#3d3354">---..~:.~:..:=</text>
+  <text x="126 159 236 258 324 335 390 445 500 522 533 566 588 1017 1028" y="488" fill="#3d3354">---.-..-~.-~=.-</text>
+  <text x="27 49 82 159 170 236 291 313 357 390 401 434 456 522 555 995 1017 1028 1039 1061" y="504" fill="#3d3354">~-.=~~::.=-.=.:-.---</text>
+</g>
+    <g id="tide" class="ascii wake">
+  <text x="192 214 247 258 280 313 324 335 379 390 423 478" y="392" fill="#ba7a7b">..--~---~~-.</text>
+  <text x="368 412 456 467 500 511 544 555 599" y="408" fill="#a86873">.~--..--~</text>
+  <text x="478 533 544 577 588 643" y="424" fill="#9b626f">...--~</text>
+  <text x="104 159 236 247" y="472" fill="#68567c">-.~~</text>
+</g>
+    <g class="ship">
+      <path d="M306 244h43q23 27-11 48h-32z M406 244h52q25 27-13 48h-39z" fill="#d6c1e1" fill-opacity=".22"/>
+      <path d="M215 354H609l-32 39H248Z" fill="#18162d" fill-opacity=".93"/>
+      <g id="sailing-ship" class="ascii ">
+  <text x="412 423 456" y="200" fill="#9d7798">--.</text>
+  <text x="401" y="200" fill="#c6978f">|</text>
+  <text x="434 445" y="200" fill="#e89174">^^</text>
+  <text x="401" y="216" fill="#c6978f">|</text>
+  <text x="313 324 335 346 357 412 423 434 445 456 467" y="232" fill="#9d7798">----.-----.</text>
+  <text x="302 401" y="232" fill="#c6978f">||</text>
+  <text x="368 478 577" y="248" fill="#9d7798">\\/</text>
+  <text x="302 401 588" y="248" fill="#c6978f">|||</text>
+  <text x="357 467" y="248" fill="#e7c7cd">::</text>
+  <text x="379 478 566" y="264" fill="#9d7798">))/</text>
+  <text x="302 401 588" y="264" fill="#c6978f">|||</text>
+  <text x="335 346 357 368 434 445 456 467" y="264" fill="#e7c7cd">::::::::</text>
+  <text x="269 280 291 379 489 522 533 544 555" y="280" fill="#9d7798">__/)).--/</text>
+  <text x="302 401 588" y="280" fill="#c6978f">|||</text>
+  <text x="324 335 346 357 368 423 434 445 456 467" y="280" fill="#e7c7cd">::::::::::</text>
+  <text x="258 302 368 379 390 401 478 533 544" y="296" fill="#9d7798">/+/__+/_/</text>
+  <text x="522 588" y="296" fill="#c6978f">||</text>
+  <text x="313 324 335 346 357 412 423 434 445 456 467" y="296" fill="#e7c7cd">:::::::::::</text>
+  <text x="247 258 269 280 291 313 324 335 346 357 412 423 434 445 456 467 533" y="312" fill="#9d7798">/___/-----------/</text>
+  <text x="302 401 588" y="312" fill="#c6978f">|||</text>
+  <text x="269 357 456 522" y="328" fill="#9d7798">\\//</text>
+  <text x="302 401 588" y="328" fill="#c6978f">|||</text>
+  <text x="225 236 247 258 269 280 291 313 324 335 346 357 368 379 390 412 423 434 445 456 467 478 489 500 511 522 533 544 555 566 577 599" y="344" fill="#9d7798">_____\______\_____/_____/_______</text>
+  <text x="302 401 588" y="344" fill="#c6978f">|||</text>
+  <text x="203 214 225 236 247 258 269 280 291 302 313 324 335 346 357 368 379 390 401 412 423 434 445 456 467 478 489 500 511 522 533 544 555 566 577 588 599 610" y="360" fill="#9d7798">__\__________________________________\</text>
+  <text x="225 236 247 258 269 291 302 313 324 335 357 368 379 390 401 423 434 445 456 467 489 500 511 522 533 555 566 577 588 599" y="376" fill="#9d7798">\____________________________/</text>
+  <text x="280 346 412 478 544" y="376" fill="#ffd081">ooooo</text>
+  <text x="291 368 445 522" y="392" fill="#6b4b71">====</text>
+  <text x="247 258 269 280 302 313 324 335 346 357 379 390 401 412 423 434 456 467 478 489 500 511 533 544 555 566 577" y="392" fill="#9d7798">\_________________________/</text>
+</g>
+    </g>
+    <path d="M828 437l-240 98h230l116-98z" fill="#302337"/>
+    <g id="pier" class="ascii ">
+  <text x="841 852 863 874 885 896 907 918" y="440" fill="#70506a">__=__==_</text>
+  <text x="830 929" y="440" fill="#bc8272">//</text>
+  <text x="797 808 819 830 841 852 863 874 885" y="456" fill="#70506a">=====__==</text>
+  <text x="720 742 753 764 775" y="456" fill="#9d735f">|--._</text>
+  <text x="786 896" y="456" fill="#bc8272">//</text>
+  <text x="731" y="456" fill="#ffd58f">*</text>
+  <text x="742 753 764 775 786 797 808 819 830 841 852" y="472" fill="#70506a">-=-_==____=</text>
+  <text x="731 863" y="472" fill="#bc8272">//</text>
+  <text x="731 742 753 764 775 786 797 808 819 830" y="488" fill="#70506a">_-===_--_=</text>
+  <text x="665 687 698 709 720" y="488" fill="#9d735f">|--._</text>
+  <text x="841" y="488" fill="#bc8272">/</text>
+  <text x="676" y="488" fill="#ffd58f">*</text>
+  <text x="643 654 665 676 687 698 709 720 731 742 753 764 775 786 797 808" y="504" fill="#70506a">__==-=-==-=_-=__</text>
+  <text x="533 544 555" y="504" fill="#86708a">___</text>
+  <text x="632 819" y="504" fill="#bc8272">//</text>
+  <text x="599 676 687 698 709 720 731 742 753 764 775 786 797" y="520" fill="#70506a">=--_=-_====--</text>
+  <text x="489 500 511 522 533 544 555 566 577 588" y="520" fill="#86708a">___/___\__</text>
+  <text x="610 632 643 654 665" y="520" fill="#9d735f">|--._</text>
+  <text x="808" y="520" fill="#bc8272">/</text>
+  <text x="621" y="520" fill="#ffd58f">*</text>
+  <text x="489 500 511 522 533 544 555 577 588" y="536" fill="#86708a">\_______/</text>
+  <text x="566" y="536" fill="#deb484">o</text>
+</g>
+    <path d="M858 192l-84 117h172l-88-117Z M931 311l35-39h55l30 39v119H777V311Z" fill="#241c33" fill-opacity=".88"/>
+    <path d="M1005 253h22v49h-22z" fill="#30253c"/>
+    <path d="M784 352h260m-260 35h260m-260 34h260" stroke="#b28a86" stroke-opacity=".18"/>
+    <g class="warm" fill="url(#lamp)">
+      <ellipse cx="830" cy="344" rx="58" ry="46"/>
+      <ellipse cx="951" cy="344" rx="58" ry="46"/>
+      <ellipse cx="929" cy="411" rx="72" ry="58"/>
+      <ellipse cx="708" cy="389" rx="54" ry="39"/>
+    </g>
+    <g id="tavern" class="ascii ">
+  <text x="852 863" y="184" fill="#ffe1a3">++</text>
+  <text x="852 863" y="200" fill="#b58789">/\</text>
+  <text x="841 874" y="216" fill="#b58789">/\</text>
+  <text x="830" y="216" fill="#ffcb91">*</text>
+  <text x="830 852 885" y="232" fill="#b58789">//\</text>
+  <text x="863 874" y="232" fill="#ffb16b">**</text>
+  <text x="819 841 852 874 885" y="248" fill="#b58789">//---</text>
+  <text x="808" y="248" fill="#d99ab1">*</text>
+  <text x="896" y="248" fill="#ffda9c">*</text>
+  <text x="863" y="248" fill="#ffe1a3">+</text>
+  <text x="808 830 874 907" y="264" fill="#b58789">//:\</text>
+  <text x="863 995 1017" y="264" fill="#c39183">|||</text>
+  <text x="786" y="280" fill="#98c2a5">*</text>
+  <text x="918" y="280" fill="#9fc8aa">*</text>
+  <text x="797 819 841 852 874 885 973 984 1028" y="280" fill="#b58789">//-()-___</text>
+  <text x="995 1017" y="280" fill="#c39183">||</text>
+  <text x="863" y="280" fill="#ffd581">o</text>
+  <text x="786 808 819 830 841 852 874 885 896 907 918 929 962 973 984 1028 1039" y="296" fill="#b58789">//---------\/___\</text>
+  <text x="995 1017" y="296" fill="#c39183">||</text>
+  <text x="863" y="296" fill="#ffe1a3">+</text>
+  <text x="775 786 797 808 819 830 841 852 874 885 896 907 918 929 951 962 973 984 1006 1028 1039 1050" y="312" fill="#b58789">/_/_____:______\_____\</text>
+  <text x="863 995 1017" y="312" fill="#c39183">|||</text>
+  <text x="940" y="312" fill="#f7ab89">*</text>
+  <text x="764" y="312" fill="#ffb784">*</text>
+  <text x="797 808 819 830 841 852 863 874 885 896 907 918 929 940 951 962 973 984 995 1006 1017 1028" y="328" fill="#a37881">======================</text>
+  <text x="775 1050" y="328" fill="#c39183">||</text>
+  <text x="786 1039" y="328" fill="#ffe1a3">++</text>
+  <text x="808 852 929 973 1006 1017" y="344" fill="#b58789">[][]::</text>
+  <text x="775 786 1039 1050" y="344" fill="#c39183">||||</text>
+  <text x="819 841 940 962" y="344" fill="#ffbd70">####</text>
+  <text x="830 951" y="344" fill="#ffe1a3">++</text>
+  <text x="808 852 929 973 1006 1017" y="360" fill="#b58789">[][]::</text>
+  <text x="775 786 1039 1050" y="360" fill="#c39183">||||</text>
+  <text x="830 951" y="360" fill="#ffbd70">##</text>
+  <text x="819 841 940 962" y="360" fill="#ffe1a3">++++</text>
+  <text x="797 808 819 830 841 852 863 874 885 896 907 918 929 940 951 962 973 984 995 1006 1017 1028" y="376" fill="#a37881">======================</text>
+  <text x="687 698 709 720 731" y="376" fill="#b58789">.---.</text>
+  <text x="775 786 1039 1050" y="376" fill="#c39183">||||</text>
+  <text x="742 753 764 819 852 907 918 929 940 951 973 1017" y="392" fill="#b58789">---[].---.[]</text>
+  <text x="687 731 775 786 1039 1050" y="392" fill="#c39183">||||||</text>
+  <text x="830 841 984 1006" y="392" fill="#ffbd70">####</text>
+  <text x="995" y="392" fill="#ffe1a3">+</text>
+  <text x="698 709 720" y="392" fill="#ffe5a8">BBS</text>
+  <text x="687 698 709 720 731 819 852 973 1017" y="408" fill="#b58789">&#x27;---&#x27;[][]</text>
+  <text x="775 786 907 951 1039 1050" y="408" fill="#c39183">||||||</text>
+  <text x="918 940 995" y="408" fill="#ffbd70">###</text>
+  <text x="830 841 929 984 1006" y="408" fill="#ffe1a3">+++++</text>
+  <text x="797 808 819 830 841 852 863 874 885 896 962 973 984 995 1006 1017 1028" y="424" fill="#b58789">_________________</text>
+  <text x="775 786 907 951 1039 1050" y="424" fill="#c39183">||||||</text>
+  <text x="929" y="424" fill="#ffb16b">*</text>
+  <text x="918 940" y="424" fill="#ffe1a3">++</text>
+  <text x="786 797 808 819 830 841 852 863 874 885 896 907 918 929 940 951 962 973 984 995 1006 1017 1028 1039" y="440" fill="#a37881">========================</text>
+  <text x="753 764 1061 1072" y="440" fill="#b58789">____</text>
+  <text x="775 1050" y="440" fill="#ffe1a3">++</text>
+  <text x="775 863 973 1061" y="456" fill="#b58789">//\\</text>
+  <text x="786 874 962 1050" y="456" fill="#c39183">||||</text>
+  <text x="764 775 797 808 819 830 841 852 984 995 1006 1017 1028 1039 1061 1072" y="472" fill="#b58789">/______/\______\</text>
+  <text x="786 874 962 1050" y="472" fill="#c39183">||||</text>
+</g>
+    <g id="shore" class="ascii ">
+  <text x="1006 1028 1050" y="296" fill="#698681">._.</text>
+  <text x="995 1006 1017 1028 1039 1050 1061 1083" y="312" fill="#698681">))\|/((.</text>
+  <text x="1006 1017 1028 1039 1050 1061 1072" y="328" fill="#698681">_\|/_))</text>
+  <text x="1039" y="344" fill="#698681">\</text>
+  <text x="1050" y="360" fill="#698681">\</text>
+  <text x="1039" y="360" fill="#786d7f">:</text>
+  <text x="1061" y="376" fill="#698681">\</text>
+  <text x="1050" y="376" fill="#786d7f">:</text>
+  <text x="1061" y="392" fill="#698681">|</text>
+  <text x="1061" y="408" fill="#698681">|</text>
+  <text x="1050" y="488" fill="#fa966b">^</text>
+  <text x="1039 1061" y="504" fill="#fa966b">/\</text>
+  <text x="1050" y="504" fill="#ffde9e">+</text>
+  <text x="1017 1083" y="520" fill="#835e71">__</text>
+  <text x="1028 1050 1072" y="520" fill="#fa966b">/*\</text>
+  <text x="1039 1061" y="520" fill="#ffc585">##</text>
+</g>
+    <g class="warm warm-late" fill="url(#lamp)">
+      <circle cx="731" cy="456" r="28"/>
+      <circle cx="676" cy="488" r="33"/>
+      <circle cx="621" cy="520" r="35"/>
+      <circle cx="1046" cy="511" r="65"/>
+    </g>
+    <rect width="1100" height="535" fill="url(#scanlines)" pointer-events="none"/>
+    <g font-family="Georgia, 'Liberation Serif', serif" font-size="83" font-weight="700">
+      <text x="38" y="127" fill="#ef9f5c" filter="url(#gold-haze)" opacity=".72">DARK LORE</text>
+      <text x="38" y="127" fill="url(#wordmark)">DARK LORE</text>
+    </g>
+    <g font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">
+      <text x="44" y="54" fill="#e6ae79" font-size="14" letter-spacing="4">EST. MMXXIV</text>
+      <text x="45" y="169" fill="#ede0f0" font-size="27" font-weight="700" letter-spacing="10">B . B . S</text>
+      <text x="1059" y="52" text-anchor="end" fill="#dfb380" font-size="16" letter-spacing="3">NODE 3 / 14400</text>
+      <path d="M44 192h231" stroke="#b57b64" stroke-opacity=".8"/>
+      <path d="M284 192h38" stroke="#e5a36c" stroke-opacity=".8"/>
+      <rect y="536" width="1100" height="42" fill="#121021"/>
+      <path d="M0 536H1100" stroke="#ad784f" stroke-opacity=".69"/>
+      <text x="29" y="563" fill="#f0c590" font-size="15" letter-spacing="2">SYSOP / CAPTAIN H. BARTER</text>
+      <text x="1071" y="563" text-anchor="end" fill="#cbb6cb" font-size="14" letter-spacing="1">CANDLELIT / TIDE RISING / FIRE GOING</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1098" height="576" rx="11" fill="none" stroke="#b8825b" stroke-opacity=".67" stroke-width="2"/>
+</svg>
